@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "note": "Human-written summaries live here, keyed by the exact source URL from the Health Canada feed. Each entry needs summary, reviewed_by and reviewed_date. Matched items without an entry are shown as 'summary pending human review' and are excluded from feed.xml. Add text only after reading the linked source; do not generate medical advice."
+  },
+  "summaries": {}
+}

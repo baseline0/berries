@@ -1,0 +1,13 @@
+{
+  "name": "periodic-table-of-berries",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static, cited periodic table of berries. No runtime nutrition API calls.",
+  "scripts": {
+    "test": "node --test tests/js/*.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

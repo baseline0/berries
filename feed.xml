@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>Periodic Table of Berries — evidence and guidance updates</title>
+<id>https://github.com/baseline0/berries/feed.xml</id>
+<link rel="self" href="/feed.xml" />
+<updated>2026-11-28T00:00:00Z</updated>
+<subtitle>Dataset releases and Health Canada guidance items with human-written summaries.</subtitle>
+<entry>
+<title>Berry dataset 0.1.0 published</title>
+<id>https://github.com/baseline0/berries/dataset/0.1.0</id>
+<link href="/data-provenance.html" />
+<updated>2026-11-28T00:00:00Z</updated>
+<summary>Curated 34 raw, frozen, canned, dried and prepared berry records from USDA FoodData Central SR Legacy. Values are stored per 100 g; the page derives per-175 mL values from documented serving weights. No nutrition API is called on page load.</summary>
+</entry>
+</feed>

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "note": "Every external claim on the site points to one of these records. Retrieved dates are the dates the cited pages or feeds were accessed for this build."
+  },
+  "sources": [
+    {
+      "id": "fdc-sr-legacy",
+      "title": "USDA FoodData Central, SR Legacy bulk release (2018-04)",
+      "publisher": "USDA Agricultural Research Service",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "retrieved": "2026-11-28",
+      "use": "Primary nutrient values, per 100 g, and USDA 1-cup portion weights.",
+      "sha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef"
+    },
+    {
+      "id": "fdc-api-spec",
+      "title": "FoodData Central API specification",
+      "publisher": "USDA Agricultural Research Service",
+      "url": "https://fdc.nal.usda.gov/api-spec/fdc_api.html",
+      "retrieved": "2026-11-28",
+      "use": "Documents FDC record and nutrient fields; no runtime API calls are made."
+    },
+    {
+      "id": "hc-classification",
+      "title": "2019 Canada's Food Guide food classification system: food and beverage categories",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/publications/food-nutrition/2019-canada-food-guide-food-classification-system-foods-beverages-categories.html",
+      "retrieved": "2026-11-28",
+      "use": "Classification context for fruit and fruit products in the Canadian food-guide context."
+    },
+    {
+      "id": "hc-selecting-foods",
+      "title": "Applying the dietary guidelines: selecting foods with little or no added sodium, saturated fat or free sugars",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/applying/selecting-little-no-added-sodium-saturated-fat-free-sugars.html",
+      "retrieved": "2026-11-28",
+      "use": "Guidance context for how syrup-packed and sweetened forms are labelled; not used to rank foods."
+    },
+    {
+      "id": "hc-fruit-table",
+      "title": "Nutrient values of some common foods (2008), section: Fruit and Fruit Juices",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html",
+      "retrieved": "2026-11-28",
+      "use": "Published fruit measures (for example 125 mL of blackberries = 76 g) used as a cross-check on derived serving weights. Health Canada uses 125 mL for most fruit; the site's 175 mL view is a display convention, not a Health Canada serving recommendation."
+    },
+    {
+      "id": "hc-rss-page",
+      "title": "Health Canada RSS feeds: Food and Nutrition",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/rss-feed.html",
+      "retrieved": "2026-11-28",
+      "use": "Locates the official Food and Nutrition guidance-monitoring feed."
+    },
+    {
+      "id": "hc-rss-feed",
+      "title": "Health Canada RSS — Food and Nutrition (Atom feed)",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/fn-an/fn-an-eng.xml",
+      "retrieved": "2026-11-28",
+      "use": "Source records for the guidance monitor; titles, dates and links are reproduced, never rewritten as health advice."
+    },
+    {
+      "id": "hc-section-1",
+      "title": "Canada's Food Guide, Section 1: the foundation of healthy eating",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/section-1-foundation-healthy-eating.html",
+      "retrieved": "2026-11-28",
+      "use": "General guidance context for fruit and vegetables in the food guide."
+    }
+  ]
+}

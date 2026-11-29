@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "feedUrl": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/fn-an/fn-an-eng.xml",
+    "sourceSnapshot": "data/hc-feed-snapshot.xml",
+    "sourceSnapshotSha256": "2f92e993b60dfd8ec11f0b47fc6128758dd006592bb129efce082fb0d7ae5455",
+    "fetchedFrom": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/fn-an/fn-an-eng.xml",
+    "matcher": "data/guidance-terms.json",
+    "summaries": "data/guidance-summaries.json",
+    "note": "Matching is discovery, not endorsement. Only items with reviewed summaries are published in feed.xml."
+  },
+  "items": [
+    {
+      "title": "Modification to the List of Permitted Food Enzymes (invertase)",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/acts-regulations/notices-proposal-notices-modification/list-permitted-food-enzymes-invertase.html",
+      "published": "2026-11-10T11:40:00-05:00",
+      "updated": "2026-11-10T11:40:00-05:00",
+      "sourceSummary": "Health Canada's Food and Nutrition Directorate completed a premarket safety assessment of a food additive submission seeking authorization for the use of a invertase from\n        Trichoderma reesei\n        strain AR-996 as a food enzyme in unstandardized fruit and vegetable products at a maximum level of use of Good Manufacturing Practice.\n      The results of the assessment support the safety of invertase from\n        T\n        .\n        reesei\n        AR-996 for its requested use. Consequently, Health Canada modified the\n        List of Permitted Food Enzymes\n        as described in this notice on\n        November 10, 2026.\n        This modification will come into force on the day it is published in the list.",
+      "matchedRequiredTerms": [
+        "fruit"
+      ],
+      "matchedOptionalTerms": [
+        "food"
+      ],
+      "matchedExcludedTerms": [],
+      "score": 2,
+      "summary": "",
+      "reviewedBy": "",
+      "reviewedDate": "",
+      "summaryStatus": "summary-pending"
+    },
+    {
+      "title": "Proposal to modify two of the Lists of Permitted Food Additives (fruit and vegetable cellulose isolate)",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/acts-regulations/notices-proposal-notices-modification/list-permitted-additives-fruit-vegetable-cellulose-isolate.html",
+      "published": "2026-10-29T1177:00:00-04:00",
+      "updated": "2026-10-29T17:00:00-04:00",
+      "sourceSummary": "Health Canada's Food and Nutrition Directorate has launched a consultation regarding the proposal to modify two of the Lists of Permitted Food Additives (fruit and vegetable cellulose isolate).\n      Health Canada completed the premarket assessment requesting that fruit and vegetable cellulose isolate (FVCI) be authorized for use as a stabilizing or thickening agent in cream for whipping at a maximum level of use of 2,000 ppm and as a bodying and texturizing agent or filler in various foods at maximum levels of use that vary according to the food.\n      The results of the premarket assessment support authorizing FVCI for its requested uses. Consequently, Health Canada proposes to authorize the use of FVCI in the foods and under the conditions specified in this notice by modifying two of the List of Permitted Food Additives. The proposed modification would come into force on the day it is published in the\n        List of Permitted Emulsifying, Gelling, Stabilizing or Thickening Agents\n        and in the\n        List of Permitted Food Additives with Other Purposes of Use\n        .",
+      "matchedRequiredTerms": [
+        "fruit"
+      ],
+      "matchedOptionalTerms": [
+        "food"
+      ],
+      "matchedExcludedTerms": [],
+      "score": 2,
+      "summary": "",
+      "reviewedBy": "",
+      "reviewedDate": "",
+      "summaryStatus": "summary-pending"
+    }
+  ]
+}

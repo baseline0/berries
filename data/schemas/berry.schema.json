@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/baseline0/berries/data/schemas/berry.schema.json",
+  "title": "Curated berry dataset",
+  "type": "object",
+  "required": ["meta", "columns", "groups", "berries"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["datasetVersion", "sourceSnapshot", "sourceSnapshotSha256", "sourceZipSha256", "sourceRetrieved", "basis", "recordCount"],
+      "properties": {
+        "datasetVersion": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "sourceSnapshot": {"type": "string"},
+        "sourceSnapshotSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "sourceZipSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "sourceRetrieved": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "basis": {"type": "string", "minLength": 20},
+        "recordCount": {"type": "integer", "minimum": 30, "maximum": 40}
+      },
+      "additionalProperties": true
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "nutrientKey", "description"],
+        "properties": {
+          "id": {"type": "string"},
+          "label": {"type": "string"},
+          "nutrientKey": {"type": "string"},
+          "invert": {"type": "boolean"},
+          "description": {"type": "string", "minLength": 20}
+        },
+        "additionalProperties": false
+      }
+    },
+    "groups": {"type": "array", "minItems": 3, "items": {"type": "string"}},
+    "berries": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": ["id", "commonName", "scientificName", "aliases", "category", "form", "preparation", "sourceDescription", "source", "serving", "nutrition", "quality", "map"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "commonName": {"type": "string", "minLength": 2},
+          "scientificName": {"type": "string", "minLength": 3},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "category": {"type": "string", "enum": ["berry", "berry-product"]},
+          "form": {"type": "string"},
+          "preparation": {"type": "string"},
+          "sourceDescription": {"type": "string", "minLength": 10},
+          "source": {
+            "type": "object",
+            "required": ["system", "dataset", "fdcId", "url", "retrieved"],
+            "properties": {
+              "system": {"const": "USDA FoodData Central"},
+              "dataset": {"const": "SR Legacy"},
+              "fdcId": {"type": "integer", "minimum": 1},
+              "url": {"type": "string", "pattern": "^https://api\\.nal\\.usda\\.gov/fdc/v1/food/[0-9]+\\?api_key=DEMO_KEY$"},
+              "retrieved": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+            },
+            "additionalProperties": false
+          },
+          "serving": {
+            "type": "object",
+            "required": ["volumeMl", "grams", "basis", "derivation", "usdaCupGrams", "conventionSource"],
+            "properties": {
+              "volumeMl": {"const": 175},
+              "grams": {"type": "number", "minimum": 20, "maximum": 300},
+              "basis": {"const": "derived"},
+              "derivation": {"type": "string", "minLength": 20},
+              "usdaCupGrams": {"type": "number", "minimum": 20},
+              "conventionSource": {"type": "string", "pattern": "^https://www\\.canada\\.ca/"},
+              "hcReference": {
+                "type": "object",
+                "required": ["measure", "grams", "scaled175Grams", "source"],
+                "properties": {
+                  "measure": {"type": "string", "minLength": 3},
+                  "grams": {"type": "number", "minimum": 1},
+                  "scaled175Grams": {"type": "number", "minimum": 1},
+                  "source": {"type": "string", "pattern": "^https://www\\.canada\\.ca/"}
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "nutrition": {
+            "type": "object",
+            "required": ["energyKcal", "protein", "fiber", "calcium", "iron", "magnesium", "phosphorus", "potassium", "sodium", "zinc", "folateDfe", "vitaminC"],
+            "properties": {
+              "energyKcal": {"type": "number", "minimum": 0, "maximum": 900},
+              "protein": {"type": "number", "minimum": 0, "maximum": 60},
+              "carbohydrate": {"type": "number", "minimum": 0, "maximum": 100},
+              "fiber": {"type": "number", "minimum": 0, "maximum": 100},
+              "sugars": {"type": "number", "minimum": 0, "maximum": 100},
+              "calcium": {"type": "number", "minimum": 0, "maximum": 2000},
+              "iron": {"type": "number", "minimum": 0, "maximum": 100},
+              "magnesium": {"type": "number", "minimum": 0, "maximum": 1000},
+              "phosphorus": {"type": "number", "minimum": 0, "maximum": 2000},
+              "potassium": {"type": "number", "minimum": 0, "maximum": 5000},
+              "sodium": {"type": "number", "minimum": 0, "maximum": 5000},
+              "zinc": {"type": "number", "minimum": 0, "maximum": 100},
+              "folateDfe": {"type": "number", "minimum": 0, "maximum": 2000},
+              "vitaminC": {"type": "number", "minimum": 0, "maximum": 500}
+            },
+            "additionalProperties": false
+          },
+          "quality": {
+            "type": "object",
+            "required": ["status", "fdcId", "sourceUrl"],
+            "properties": {
+              "status": {"type": "string", "enum": ["human-verified", "agent-extracted", "unaudited", "disputed"]},
+              "fdcId": {"type": "integer"},
+              "sourceUrl": {"type": "string"}
+            },
+            "additionalProperties": false
+          },
+          "map": {
+            "type": "object",
+            "required": ["group", "column", "symbol", "why", "rankPercentile"],
+            "properties": {
+              "group": {"type": "string"},
+              "column": {"type": "string"},
+              "symbol": {"type": "string", "pattern": "^[0-9]{2}\\.[0-9]{2}$"},
+              "why": {"type": "string", "minLength": 40},
+              "rankPercentile": {"type": "number", "minimum": 0, "maximum": 1}
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

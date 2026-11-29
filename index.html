@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Periodic Table of Berries</title>
+  <meta name="description" content="A static, cited table of 34 raw, frozen, canned, dried and prepared berries: nutrient values per 100 g or per 175 mL serving, with USDA sources and derived-value labels.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" type="application/atom+xml" href="feed.xml" title="Berry evidence and guidance updates">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">Static evidence table · dataset 0.1.0</p>
+    <h1>Periodic Table of Berries</h1>
+    <p class="lede">Rows group berries by botanical genus. Columns are nutrient dimensions, positioned by relative density within this table. Every value links to a USDA FoodData Central record; per-serving values are labelled as derived. Forms and sweetened or syrup-packed preparations are stated in each panel.</p>
+    <nav aria-label="Site">
+      <a href="methodology.html">Method</a>
+      <a href="data-provenance.html">Data provenance</a>
+      <a href="image-credits.html">Image credits</a>
+      <a href="feed.xml">Feed</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <noscript><p>This table needs JavaScript to read the committed JSON data. You can read the same data and citations on the <a href="data-provenance.html">provenance page</a>.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p>Nutrient reporting only. This site does not provide medical advice, diagnose or treat any condition, or rank foods by health effect.</p>
+    <p>Values are from USDA FoodData Central SR Legacy. Serving convention and classification context are from Health Canada. Images are locally stored Creative Commons photographs with <a href="image-credits.html">credits</a>. See <a href="methodology.html">method</a> and <a href="data-provenance.html">provenance</a>.</p>
+  </footer>
+
+  <script type="module">
+    import { initApp } from "./app.js";
+    initApp().catch((error) => {
+      const main = document.getElementById("app");
+      main.textContent = `Could not load the berry data: ${error.message}`;
+    });
+  </script>
+</body>
+</html>

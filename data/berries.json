@@ -1,0 +1,1883 @@
+{
+  "meta": {
+    "title": "Periodic Table of Berries — curated nutrient dataset",
+    "datasetVersion": "0.1.0",
+    "generatedBy": "scripts/build_data.py",
+    "sourceSnapshot": "data/fdc-snapshot.json",
+    "sourceSnapshotSha256": "b423fb8e73f081d07b37ecc71d1594062bf7fc9ccc15c6e89566bfae5d2842ba",
+    "sourceZipSha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef",
+    "sourceRetrieved": "2026-11-28",
+    "basis": "All nutrition values are per 100 g as published; per-175 mL values are derived at runtime from serving.grams.",
+    "recordCount": 34
+  },
+  "columns": [
+    {
+      "id": "fiber",
+      "label": "Fibre density",
+      "nutrientKey": "fiber",
+      "description": "Highest relative dietary fibre density per 100 g among the five shown dimensions."
+    },
+    {
+      "id": "potassium",
+      "label": "Potassium density",
+      "nutrientKey": "potassium",
+      "description": "Highest relative potassium density per 100 g among the five shown dimensions."
+    },
+    {
+      "id": "vitamin-c",
+      "label": "Vitamin C density",
+      "nutrientKey": "vitaminC",
+      "description": "Highest relative vitamin C density per 100 g among the five shown dimensions."
+    },
+    {
+      "id": "folate",
+      "label": "Folate density",
+      "nutrientKey": "folateDfe",
+      "description": "Highest relative folate (DFE) density per 100 g among the five shown dimensions."
+    },
+    {
+      "id": "sodium-low",
+      "label": "Lower sodium",
+      "nutrientKey": "sodium",
+      "invert": true,
+      "description": "Lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim."
+    }
+  ],
+  "groups": [
+    "Fragaria",
+    "Morus",
+    "Ribes",
+    "Rubus",
+    "Sambucus",
+    "Vaccinium",
+    "Vitis"
+  ],
+  "berries": [
+    {
+      "id": "blackberry-raw",
+      "commonName": "Blackberries",
+      "scientificName": "Rubus fruticosus",
+      "aliases": [
+        "brambleberry"
+      ],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Blackberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173946,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173946?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 108.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 144.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html",
+        "hcReference": {
+          "measure": "125 mL",
+          "grams": 76,
+          "scaled175Grams": 106.4,
+          "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+        }
+      },
+      "nutrition": {
+        "energyKcal": 43.0,
+        "protein": 1.39,
+        "fiber": 5.3,
+        "calcium": 29.0,
+        "iron": 0.62,
+        "magnesium": 20.0,
+        "phosphorus": 22.0,
+        "potassium": 162,
+        "sodium": 1.0,
+        "zinc": 0.53,
+        "folateDfe": 25.0,
+        "vitaminC": 21.0,
+        "carbohydrate": 9.61,
+        "sugars": 4.88
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173946,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173946?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "fiber",
+        "symbol": "01.01",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus fruticosus. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.818
+      }
+    },
+    {
+      "id": "blackberry-frozen",
+      "commonName": "Blackberries, frozen",
+      "scientificName": "Rubus fruticosus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "sourceDescription": "Blackberries, frozen, unsweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171710,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171710?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 113.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 151.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 64.0,
+        "protein": 1.18,
+        "fiber": 5.0,
+        "calcium": 29.0,
+        "iron": 0.8,
+        "magnesium": 22.0,
+        "phosphorus": 30.0,
+        "potassium": 140,
+        "sodium": 1.0,
+        "zinc": 0.25,
+        "folateDfe": 34.0,
+        "vitaminC": 3.1,
+        "carbohydrate": 15.7,
+        "sugars": 10.7
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171710,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171710?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.01",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus fruticosus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.939
+      }
+    },
+    {
+      "id": "blackberry-canned-syrup",
+      "commonName": "Blackberries in heavy syrup",
+      "scientificName": "Rubus fruticosus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup, solids and liquids",
+      "sourceDescription": "Blackberries, canned, heavy syrup, solids and liquids",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171709,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171709?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 192.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 256.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 92.0,
+        "protein": 1.31,
+        "fiber": 3.4,
+        "calcium": 21.0,
+        "iron": 0.65,
+        "magnesium": 17.0,
+        "phosphorus": 14.0,
+        "potassium": 99.0,
+        "sodium": 3.0,
+        "zinc": 0.18,
+        "folateDfe": 27.0,
+        "vitaminC": 2.8,
+        "carbohydrate": 23.1,
+        "sugars": 19.7
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171709,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171709?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.02",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus fruticosus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.848
+      }
+    },
+    {
+      "id": "blackberry-wild-raw",
+      "commonName": "Wild blackberries",
+      "scientificName": "Rubus spp.",
+      "aliases": [
+        "wild brambleberry"
+      ],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw (Alaska Native)",
+      "sourceDescription": "Blackberries, wild, raw (Alaska Native)",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168982,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168982?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 117.8,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 157.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 52.0,
+        "protein": 0.84,
+        "fiber": 3.2,
+        "calcium": 5.0,
+        "iron": 0.21,
+        "magnesium": 4.0,
+        "phosphorus": 11.0,
+        "potassium": 75.0,
+        "sodium": 6.0,
+        "zinc": 0.15,
+        "folateDfe": 11.0,
+        "vitaminC": 4.7,
+        "carbohydrate": 9.84,
+        "sugars": 3.65
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168982,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168982?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.03",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus spp.. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.545
+      }
+    },
+    {
+      "id": "blueberry-raw",
+      "commonName": "Blueberries",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [
+        "highbush blueberry"
+      ],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Blueberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171711,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171711?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 111.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 148.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html",
+        "hcReference": {
+          "measure": "125 mL",
+          "grams": 77,
+          "scaled175Grams": 107.8,
+          "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+        }
+      },
+      "nutrition": {
+        "energyKcal": 57.0,
+        "protein": 0.74,
+        "fiber": 2.4,
+        "calcium": 6.0,
+        "iron": 0.28,
+        "magnesium": 6.0,
+        "phosphorus": 12.0,
+        "potassium": 77.0,
+        "sodium": 1.0,
+        "zinc": 0.16,
+        "folateDfe": 6.0,
+        "vitaminC": 9.7,
+        "carbohydrate": 14.5,
+        "sugars": 9.96
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171711,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171711?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.01",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.758
+      }
+    },
+    {
+      "id": "blueberry-frozen-unsweetened",
+      "commonName": "Blueberries, frozen unsweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "sourceDescription": "Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173950,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173950?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 116.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 155.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html",
+        "hcReference": {
+          "measure": "125 mL",
+          "grams": 82,
+          "scaled175Grams": 114.8,
+          "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+        }
+      },
+      "nutrition": {
+        "energyKcal": 51.0,
+        "protein": 0.42,
+        "fiber": 2.7,
+        "calcium": 8.0,
+        "iron": 0.18,
+        "magnesium": 5.0,
+        "phosphorus": 11.0,
+        "potassium": 54.0,
+        "sodium": 1.0,
+        "zinc": 0.07,
+        "folateDfe": 7.0,
+        "vitaminC": 2.5,
+        "carbohydrate": 12.2,
+        "sugars": 8.45
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173950,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173950?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.02",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.727
+      }
+    },
+    {
+      "id": "blueberry-frozen-sweetened",
+      "commonName": "Blueberries, frozen sweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, sweetened",
+      "sourceDescription": "Blueberries, frozen, sweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173951,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173951?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 172.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 230.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 85.0,
+        "protein": 0.4,
+        "fiber": 2.2,
+        "calcium": 6.0,
+        "iron": 0.39,
+        "magnesium": 2.0,
+        "phosphorus": 7.0,
+        "potassium": 60.0,
+        "sodium": 1.0,
+        "zinc": 0.06,
+        "folateDfe": 7.0,
+        "vitaminC": 1.0,
+        "carbohydrate": 22.0,
+        "sugars": 19.7
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173951,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173951?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.03",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.697
+      }
+    },
+    {
+      "id": "blueberry-canned-heavy-syrup",
+      "commonName": "Blueberries in heavy syrup",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup, solids and liquids",
+      "sourceDescription": "Blueberries, canned, heavy syrup, solids and liquids",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173948,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173948?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 192.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 256.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 88.0,
+        "protein": 0.65,
+        "fiber": 1.6,
+        "calcium": 5.0,
+        "iron": 0.33,
+        "magnesium": 4.0,
+        "phosphorus": 10.0,
+        "potassium": 40.0,
+        "sodium": 3.0,
+        "zinc": 0.07,
+        "folateDfe": 2.0,
+        "vitaminC": 1.1,
+        "carbohydrate": 22.1,
+        "sugars": 20.5
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173948,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173948?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.04",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.303
+      }
+    },
+    {
+      "id": "blueberry-canned-light-syrup",
+      "commonName": "Blueberries in light syrup, drained",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in light syrup, drained",
+      "sourceDescription": "Blueberries, canned, light syrup, drained",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168179,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168179?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 183.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 244.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 88.0,
+        "protein": 1.04,
+        "fiber": 2.6,
+        "calcium": 6.0,
+        "iron": 0.43,
+        "magnesium": 4.0,
+        "phosphorus": 12.0,
+        "potassium": 54.0,
+        "sodium": 3.0,
+        "zinc": 0.09,
+        "folateDfe": 2.0,
+        "vitaminC": 0.5,
+        "carbohydrate": 22.7,
+        "sugars": 17.4
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168179,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168179?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "fiber",
+        "symbol": "01.02",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.364
+      }
+    },
+    {
+      "id": "blueberry-dried-sweetened",
+      "commonName": "Blueberries, dried sweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "dried, sweetened",
+      "sourceDescription": "Blueberries, dried, sweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168158,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168158?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 30.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 40.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 317,
+        "protein": 2.5,
+        "fiber": 7.5,
+        "calcium": 19.0,
+        "iron": 0.9,
+        "magnesium": 18.0,
+        "phosphorus": 36.0,
+        "potassium": 214,
+        "sodium": 3.0,
+        "zinc": 0.49,
+        "folateDfe": 12.0,
+        "vitaminC": 23.8,
+        "carbohydrate": 80.0,
+        "sugars": 67.5
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168158,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168158?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "fiber",
+        "symbol": "01.03",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium corymbosum. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 1.0
+      }
+    },
+    {
+      "id": "blueberry-wild-canned-heavy-syrup",
+      "commonName": "Wild blueberries in heavy syrup",
+      "scientificName": "Vaccinium spp.",
+      "aliases": [
+        "lowbush blueberry"
+      ],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "wild, canned in heavy syrup, drained",
+      "sourceDescription": "Blueberries, wild, canned, heavy syrup, drained",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168180,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168180?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 239.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 319.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 107,
+        "protein": 0.56,
+        "fiber": 4.9,
+        "calcium": 19.0,
+        "iron": 2.2,
+        "magnesium": 6.0,
+        "phosphorus": 14.0,
+        "potassium": 46.0,
+        "sodium": 1.0,
+        "zinc": 0.12,
+        "folateDfe": 8.0,
+        "vitaminC": 0.3,
+        "carbohydrate": 28.3,
+        "sugars": 19.3
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168180,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168180?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.05",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium spp.. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.788
+      }
+    },
+    {
+      "id": "boysenberry-canned-syrup",
+      "commonName": "Boysenberries in heavy syrup",
+      "scientificName": "Rubus ursinus × Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup",
+      "sourceDescription": "Boysenberries, canned, heavy syrup",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171712,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171712?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 192.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 256.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 88.0,
+        "protein": 0.99,
+        "fiber": 2.6,
+        "calcium": 18.0,
+        "iron": 0.43,
+        "magnesium": 11.0,
+        "phosphorus": 10.0,
+        "potassium": 90.0,
+        "sodium": 3.0,
+        "zinc": 0.19,
+        "folateDfe": 34.0,
+        "vitaminC": 6.2,
+        "carbohydrate": 22.3
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171712,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171712?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.04",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus ursinus × Rubus idaeus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.97
+      }
+    },
+    {
+      "id": "boysenberry-frozen",
+      "commonName": "Boysenberries, frozen",
+      "scientificName": "Rubus ursinus × Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "sourceDescription": "Boysenberries, frozen, unsweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171713,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171713?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 99.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 132.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 50.0,
+        "protein": 1.1,
+        "fiber": 5.3,
+        "calcium": 27.0,
+        "iron": 0.85,
+        "magnesium": 16.0,
+        "phosphorus": 27.0,
+        "potassium": 139,
+        "sodium": 1.0,
+        "zinc": 0.22,
+        "folateDfe": 63.0,
+        "vitaminC": 3.1,
+        "carbohydrate": 12.2,
+        "sugars": 6.89
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171713,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171713?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.05",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus ursinus × Rubus idaeus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 1.0
+      }
+    },
+    {
+      "id": "cranberry-raw",
+      "commonName": "Cranberries",
+      "scientificName": "Vaccinium macrocarpon",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Cranberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171722,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171722?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 82.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 110.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 46.0,
+        "protein": 0.46,
+        "fiber": 3.6,
+        "calcium": 8.0,
+        "iron": 0.23,
+        "magnesium": 6.0,
+        "phosphorus": 11.0,
+        "potassium": 80.0,
+        "sodium": 2.0,
+        "zinc": 0.09,
+        "folateDfe": 1.0,
+        "vitaminC": 14.0,
+        "carbohydrate": 12.0,
+        "sugars": 4.27
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171722,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171722?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "fiber",
+        "symbol": "01.04",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium macrocarpon. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.576
+      }
+    },
+    {
+      "id": "cranberry-dried-sweetened",
+      "commonName": "Cranberries, dried sweetened",
+      "scientificName": "Vaccinium macrocarpon",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "dried, sweetened",
+      "sourceDescription": "Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171723,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171723?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 30.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 40.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 308,
+        "protein": 0.17,
+        "fiber": 5.3,
+        "calcium": 9.0,
+        "iron": 0.39,
+        "magnesium": 4.0,
+        "phosphorus": 8.0,
+        "potassium": 49.0,
+        "sodium": 5.0,
+        "zinc": 0.1,
+        "folateDfe": 0.0,
+        "vitaminC": 0.2,
+        "carbohydrate": 82.8,
+        "sugars": 72.6
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171723,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171723?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "fiber",
+        "symbol": "01.05",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium macrocarpon. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.879
+      }
+    },
+    {
+      "id": "currant-red-white-raw",
+      "commonName": "Red and white currants",
+      "scientificName": "Ribes rubrum",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Currants, red and white, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173964,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173964?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 84.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 112.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 56.0,
+        "protein": 1.4,
+        "fiber": 4.3,
+        "calcium": 33.0,
+        "iron": 1.0,
+        "magnesium": 13.0,
+        "phosphorus": 44.0,
+        "potassium": 275,
+        "sodium": 1.0,
+        "zinc": 0.23,
+        "folateDfe": 8.0,
+        "vitaminC": 41.0,
+        "carbohydrate": 13.8,
+        "sugars": 7.37
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173964,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173964?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Ribes",
+        "column": "potassium",
+        "symbol": "02.01",
+        "why": "Grouped under Ribes from the recorded scientific name Ribes rubrum. Placed in the potassium density column because it has the highest relative potassium density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.939
+      }
+    },
+    {
+      "id": "currant-zante-dried",
+      "commonName": "Zante currants",
+      "scientificName": "Vitis vinifera",
+      "aliases": [
+        "dried Corinth grapes"
+      ],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "dried small grapes",
+      "sourceDescription": "Currants, zante, dried",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171724,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171724?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 108.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 144.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 290,
+        "protein": 3.43,
+        "fiber": 4.4,
+        "calcium": 88.0,
+        "iron": 1.88,
+        "magnesium": 36.0,
+        "phosphorus": 99.0,
+        "potassium": 777,
+        "sodium": 43.0,
+        "zinc": 0.37,
+        "folateDfe": 10.0,
+        "vitaminC": 4.7,
+        "carbohydrate": 77.0,
+        "sugars": 62.3
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171724,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171724?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vitis",
+        "column": "potassium",
+        "symbol": "02.02",
+        "why": "Grouped under Vitis from the recorded scientific name Vitis vinifera. Placed in the potassium density column because it has the highest relative potassium density per 100 g among the five shown dimensions.",
+        "rankPercentile": 1.0
+      }
+    },
+    {
+      "id": "elderberry-raw",
+      "commonName": "Elderberries",
+      "scientificName": "Sambucus nigra",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw; reported as published, not a preparation recommendation",
+      "sourceDescription": "Elderberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 171727,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/171727?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 108.8,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 145.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 73.0,
+        "protein": 0.66,
+        "fiber": 7.0,
+        "calcium": 38.0,
+        "iron": 1.6,
+        "magnesium": 5.0,
+        "phosphorus": 39.0,
+        "potassium": 280,
+        "sodium": 6.0,
+        "zinc": 0.11,
+        "folateDfe": 6.0,
+        "vitaminC": 36.0,
+        "carbohydrate": 18.4
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 171727,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/171727?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Sambucus",
+        "column": "fiber",
+        "symbol": "01.06",
+        "why": "Grouped under Sambucus from the recorded scientific name Sambucus nigra. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.97
+      }
+    },
+    {
+      "id": "gooseberry-raw",
+      "commonName": "Gooseberries",
+      "scientificName": "Ribes uva-crispa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Gooseberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173030,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173030?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 112.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 150.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 44.0,
+        "protein": 0.88,
+        "fiber": 4.3,
+        "calcium": 25.0,
+        "iron": 0.31,
+        "magnesium": 10.0,
+        "phosphorus": 27.0,
+        "potassium": 198,
+        "sodium": 1.0,
+        "zinc": 0.12,
+        "folateDfe": 6.0,
+        "vitaminC": 27.7,
+        "carbohydrate": 10.2
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173030,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173030?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Ribes",
+        "column": "potassium",
+        "symbol": "02.03",
+        "why": "Grouped under Ribes from the recorded scientific name Ribes uva-crispa. Placed in the potassium density column because it has the highest relative potassium density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.879
+      }
+    },
+    {
+      "id": "gooseberry-canned-light-syrup",
+      "commonName": "Gooseberries in light syrup",
+      "scientificName": "Ribes uva-crispa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in light syrup pack, solids and liquids",
+      "sourceDescription": "Gooseberries, canned, light syrup pack, solids and liquids",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173031,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173031?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 189.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 252.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 73.0,
+        "protein": 0.65,
+        "fiber": 2.4,
+        "calcium": 16.0,
+        "iron": 0.33,
+        "magnesium": 6.0,
+        "phosphorus": 7.0,
+        "potassium": 77.0,
+        "sodium": 2.0,
+        "zinc": 0.11,
+        "folateDfe": 3.0,
+        "vitaminC": 10.0,
+        "carbohydrate": 18.8
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173031,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173031?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Ribes",
+        "column": "sodium-low",
+        "symbol": "05.06",
+        "why": "Grouped under Ribes from the recorded scientific name Ribes uva-crispa. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.545
+      }
+    },
+    {
+      "id": "loganberry-frozen",
+      "commonName": "Loganberries, frozen",
+      "scientificName": "Rubus × loganobaccus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen",
+      "sourceDescription": "Loganberries, frozen",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 169088,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/169088?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 110.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 147.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 55.0,
+        "protein": 1.52,
+        "fiber": 5.3,
+        "calcium": 26.0,
+        "iron": 0.64,
+        "magnesium": 21.0,
+        "phosphorus": 26.0,
+        "potassium": 145,
+        "sodium": 1.0,
+        "zinc": 0.34,
+        "folateDfe": 26.0,
+        "vitaminC": 15.3,
+        "carbohydrate": 13.0,
+        "sugars": 7.7
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 169088,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/169088?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "fiber",
+        "symbol": "01.07",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus × loganobaccus. Placed in the fibre density column because it has the highest relative dietary fibre density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.909
+      }
+    },
+    {
+      "id": "mulberry-raw",
+      "commonName": "Mulberries",
+      "scientificName": "Morus spp.",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Mulberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 169913,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/169913?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 105.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 140.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 43.0,
+        "protein": 1.44,
+        "fiber": 1.7,
+        "calcium": 39.0,
+        "iron": 1.85,
+        "magnesium": 18.0,
+        "phosphorus": 38.0,
+        "potassium": 194,
+        "sodium": 10.0,
+        "zinc": 0.12,
+        "folateDfe": 6.0,
+        "vitaminC": 36.4,
+        "carbohydrate": 9.8,
+        "sugars": 8.1
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 169913,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/169913?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Morus",
+        "column": "vitamin-c",
+        "symbol": "03.01",
+        "why": "Grouped under Morus from the recorded scientific name Morus spp.. Placed in the vitamin c density column because it has the highest relative vitamin C density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.879
+      }
+    },
+    {
+      "id": "raspberry-raw",
+      "commonName": "Raspberries",
+      "scientificName": "Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Raspberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 167755,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/167755?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 92.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 123.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 52.0,
+        "protein": 1.2,
+        "fiber": 6.5,
+        "calcium": 25.0,
+        "iron": 0.69,
+        "magnesium": 22.0,
+        "phosphorus": 29.0,
+        "potassium": 151,
+        "sodium": 1.0,
+        "zinc": 0.42,
+        "folateDfe": 21.0,
+        "vitaminC": 26.2,
+        "carbohydrate": 11.9,
+        "sugars": 4.42
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 167755,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/167755?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "sodium-low",
+        "symbol": "05.07",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus idaeus. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.97
+      }
+    },
+    {
+      "id": "raspberry-frozen-unsweetened",
+      "commonName": "Raspberries, frozen unsweetened",
+      "scientificName": "Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, red, unsweetened",
+      "sourceDescription": "Raspberries, frozen, red, unsweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168209,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168209?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 105.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 140.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 56.0,
+        "protein": 1.15,
+        "fiber": 4.3,
+        "calcium": 24.0,
+        "iron": 0.76,
+        "magnesium": 23.0,
+        "phosphorus": 30.0,
+        "potassium": 184,
+        "sodium": 4.0,
+        "zinc": 0.31,
+        "folateDfe": 28.0,
+        "vitaminC": 17.6,
+        "carbohydrate": 12.6,
+        "sugars": 6.54
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168209,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168209?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.06",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus idaeus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.879
+      }
+    },
+    {
+      "id": "raspberry-frozen-sweetened",
+      "commonName": "Raspberries, frozen sweetened",
+      "scientificName": "Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, red, sweetened",
+      "sourceDescription": "Raspberries, frozen, red, sweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 167757,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/167757?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 187.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 250.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 103,
+        "protein": 0.7,
+        "fiber": 4.4,
+        "calcium": 15.0,
+        "iron": 0.65,
+        "magnesium": 13.0,
+        "phosphorus": 17.0,
+        "potassium": 114,
+        "sodium": 1.0,
+        "zinc": 0.18,
+        "folateDfe": 26.0,
+        "vitaminC": 16.5,
+        "carbohydrate": 26.2,
+        "sugars": 21.8
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 167757,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/167757?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "sodium-low",
+        "symbol": "05.08",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus idaeus. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.939
+      }
+    },
+    {
+      "id": "raspberry-canned-syrup",
+      "commonName": "Raspberries in heavy syrup",
+      "scientificName": "Rubus idaeus",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned, red, heavy syrup pack, solids and liquids",
+      "sourceDescription": "Raspberries, canned, red, heavy syrup pack, solids and liquids",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 167756,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/167756?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 192.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 256.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 91.0,
+        "protein": 0.83,
+        "fiber": 3.3,
+        "calcium": 11.0,
+        "iron": 0.42,
+        "magnesium": 12.0,
+        "phosphorus": 9.0,
+        "potassium": 94.0,
+        "sodium": 3.0,
+        "zinc": 0.16,
+        "folateDfe": 11.0,
+        "vitaminC": 8.7,
+        "carbohydrate": 23.4,
+        "sugars": 20.1
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 167756,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/167756?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "folate",
+        "symbol": "04.07",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus idaeus. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.576
+      }
+    },
+    {
+      "id": "strawberry-raw",
+      "commonName": "Strawberries",
+      "scientificName": "Fragaria × ananassa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "sourceDescription": "Strawberries, raw",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 167762,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/167762?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 174.0,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 232.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 32.0,
+        "protein": 0.67,
+        "fiber": 2.0,
+        "calcium": 16.0,
+        "iron": 0.41,
+        "magnesium": 13.0,
+        "phosphorus": 24.0,
+        "potassium": 153,
+        "sodium": 1.0,
+        "zinc": 0.14,
+        "folateDfe": 24.0,
+        "vitaminC": 58.8,
+        "carbohydrate": 7.68,
+        "sugars": 4.89
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 167762,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/167762?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Fragaria",
+        "column": "vitamin-c",
+        "symbol": "03.02",
+        "why": "Grouped under Fragaria from the recorded scientific name Fragaria × ananassa. Placed in the vitamin c density column because it has the highest relative vitamin C density per 100 g among the five shown dimensions.",
+        "rankPercentile": 1.0
+      }
+    },
+    {
+      "id": "strawberry-frozen-unsweetened",
+      "commonName": "Strawberries, frozen unsweetened",
+      "scientificName": "Fragaria × ananassa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "sourceDescription": "Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168173,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168173?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 111.8,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 149.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 35.0,
+        "protein": 0.43,
+        "fiber": 2.1,
+        "calcium": 16.0,
+        "iron": 0.75,
+        "magnesium": 11.0,
+        "phosphorus": 13.0,
+        "potassium": 148,
+        "sodium": 2.0,
+        "zinc": 0.13,
+        "folateDfe": 17.0,
+        "vitaminC": 41.2,
+        "carbohydrate": 9.13,
+        "sugars": 4.56
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168173,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168173?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Fragaria",
+        "column": "vitamin-c",
+        "symbol": "03.03",
+        "why": "Grouped under Fragaria from the recorded scientific name Fragaria × ananassa. Placed in the vitamin c density column because it has the highest relative vitamin C density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.939
+      }
+    },
+    {
+      "id": "strawberry-frozen-sweetened",
+      "commonName": "Strawberries, frozen sweetened",
+      "scientificName": "Fragaria × ananassa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "frozen, sweetened, sliced",
+      "sourceDescription": "Strawberries, frozen, sweetened, sliced",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168174,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168174?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 191.3,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 255.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 96.0,
+        "protein": 0.53,
+        "fiber": 1.9,
+        "calcium": 11.0,
+        "iron": 0.59,
+        "magnesium": 7.0,
+        "phosphorus": 13.0,
+        "potassium": 98.0,
+        "sodium": 3.0,
+        "zinc": 0.06,
+        "folateDfe": 15.0,
+        "vitaminC": 41.4,
+        "carbohydrate": 25.9,
+        "sugars": 24.0
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168174,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168174?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Fragaria",
+        "column": "vitamin-c",
+        "symbol": "03.04",
+        "why": "Grouped under Fragaria from the recorded scientific name Fragaria × ananassa. Placed in the vitamin c density column because it has the highest relative vitamin C density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.97
+      }
+    },
+    {
+      "id": "strawberry-canned-syrup",
+      "commonName": "Strawberries in heavy syrup",
+      "scientificName": "Fragaria × ananassa",
+      "aliases": [],
+      "category": "berry",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup pack, solids and liquids",
+      "sourceDescription": "Strawberries, canned, heavy syrup pack, solids and liquids",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168172,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168172?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 190.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 254.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 92.0,
+        "protein": 0.56,
+        "fiber": 1.7,
+        "calcium": 13.0,
+        "iron": 0.49,
+        "magnesium": 8.0,
+        "phosphorus": 12.0,
+        "potassium": 86.0,
+        "sodium": 4.0,
+        "zinc": 0.09,
+        "folateDfe": 28.0,
+        "vitaminC": 31.7,
+        "carbohydrate": 23.5,
+        "sugars": 21.8
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168172,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168172?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Fragaria",
+        "column": "folate",
+        "symbol": "04.08",
+        "why": "Grouped under Fragaria from the recorded scientific name Fragaria × ananassa. Placed in the folate density column because it has the highest relative folate (DFE) density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.909
+      }
+    },
+    {
+      "id": "cranberry-sauce-canned",
+      "commonName": "Cranberry sauce, canned",
+      "scientificName": "Vaccinium macrocarpon",
+      "aliases": [],
+      "category": "berry-product",
+      "form": "prepared product",
+      "preparation": "canned, sweetened",
+      "sourceDescription": "Cranberry sauce, canned, sweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173961,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173961?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 207.8,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 277.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 159,
+        "protein": 0.9,
+        "fiber": 1.1,
+        "calcium": 3.0,
+        "iron": 0.41,
+        "magnesium": 2.0,
+        "phosphorus": 4.0,
+        "potassium": 28.0,
+        "sodium": 5.0,
+        "zinc": 0.03,
+        "folateDfe": 1.0,
+        "vitaminC": 1.0,
+        "carbohydrate": 40.4,
+        "sugars": 31.8
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173961,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173961?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.09",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium macrocarpon. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.182
+      }
+    },
+    {
+      "id": "cranberry-juice-unsweetened",
+      "commonName": "Cranberry juice, unsweetened",
+      "scientificName": "Vaccinium macrocarpon",
+      "aliases": [],
+      "category": "berry-product",
+      "form": "juice",
+      "preparation": "bottled, unsweetened",
+      "sourceDescription": "Cranberry juice, unsweetened",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 168117,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/168117?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 189.8,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 253.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 46.0,
+        "protein": 0.39,
+        "fiber": 0.1,
+        "calcium": 8.0,
+        "iron": 0.25,
+        "magnesium": 6.0,
+        "phosphorus": 13.0,
+        "potassium": 77.0,
+        "sodium": 2.0,
+        "zinc": 0.1,
+        "folateDfe": 1.0,
+        "vitaminC": 9.3,
+        "carbohydrate": 12.2,
+        "sugars": 12.1
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 168117,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/168117?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "sodium-low",
+        "symbol": "05.10",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium macrocarpon. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.485
+      }
+    },
+    {
+      "id": "blueberry-pie-filling",
+      "commonName": "Blueberry pie filling",
+      "scientificName": "Vaccinium spp.",
+      "aliases": [],
+      "category": "berry-product",
+      "form": "prepared product",
+      "preparation": "canned pie filling",
+      "sourceDescription": "Pie fillings, blueberry, canned",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 167738,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/167738?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 196.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 262.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 181,
+        "protein": 0.41,
+        "fiber": 2.6,
+        "calcium": 27.0,
+        "iron": 0.8,
+        "magnesium": 10.0,
+        "phosphorus": 12.0,
+        "potassium": 115,
+        "sodium": 12.0,
+        "zinc": 0.1,
+        "folateDfe": 1.0,
+        "vitaminC": 0.7,
+        "carbohydrate": 44.4,
+        "sugars": 37.8
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 167738,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/167738?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Vaccinium",
+        "column": "potassium",
+        "symbol": "02.04",
+        "why": "Grouped under Vaccinium from the recorded scientific name Vaccinium spp.. Placed in the potassium density column because it has the highest relative potassium density per 100 g among the five shown dimensions.",
+        "rankPercentile": 0.545
+      }
+    },
+    {
+      "id": "blackberry-juice-canned",
+      "commonName": "Blackberry juice, canned",
+      "scientificName": "Rubus spp.",
+      "aliases": [],
+      "category": "berry-product",
+      "form": "juice",
+      "preparation": "canned",
+      "sourceDescription": "Blackberry juice, canned",
+      "source": {
+        "system": "USDA FoodData Central",
+        "dataset": "SR Legacy",
+        "fdcId": 173947,
+        "url": "https://api.nal.usda.gov/fdc/v1/food/173947?api_key=DEMO_KEY",
+        "retrieved": "2026-11-28"
+      },
+      "serving": {
+        "volumeMl": 175,
+        "grams": 187.5,
+        "basis": "derived",
+        "derivation": "75% of the USDA 1-cup portion (175 mL is about 3/4 of a US cup); Health Canada's fruit table uses 125 mL for most fruit",
+        "usdaCupGrams": 250.0,
+        "conventionSource": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      },
+      "nutrition": {
+        "energyKcal": 38.0,
+        "protein": 0.3,
+        "fiber": 0.1,
+        "calcium": 12.0,
+        "iron": 0.48,
+        "magnesium": 21.0,
+        "phosphorus": 12.0,
+        "potassium": 135,
+        "sodium": 1.0,
+        "zinc": 0.41,
+        "folateDfe": 10.0,
+        "vitaminC": 11.3,
+        "carbohydrate": 7.8,
+        "sugars": 7.7
+      },
+      "quality": {
+        "status": "agent-extracted",
+        "fdcId": 173947,
+        "sourceUrl": "https://api.nal.usda.gov/fdc/v1/food/173947?api_key=DEMO_KEY"
+      },
+      "map": {
+        "group": "Rubus",
+        "column": "sodium-low",
+        "symbol": "05.11",
+        "why": "Grouped under Rubus from the recorded scientific name Rubus spp.. Placed in the lower sodium column because it has the lowest relative sodium density per 100 g among the five shown dimensions. This is a comparison within this table, not a health claim.",
+        "rankPercentile": 0.636
+      }
+    }
+  ]
+}

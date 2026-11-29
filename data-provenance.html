@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data provenance — Periodic Table of Berries</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">Version-controlled evidence</p>
+    <h1>Data provenance</h1>
+    <p class="lede">The page reads committed JSON only. It never queries a nutrition API at load time. The dataset snapshot, selection, validator and generator are all in this repository.</p>
+    <nav aria-label="Site"><a href="index.html">Table</a><a href="methodology.html">Method</a><a href="image-credits.html">Image credits</a><a href="feed.xml">Feed</a></nav>
+  </header>
+
+  <main class="prose">
+    <h2>Dataset chain</h2>
+    <ol>
+      <li><code>data/fdc-snapshot.json</code> holds verbatim extracted nutrient and portion fields for the 34 selected USDA FoodData Central records. Its recorded SHA-256 is checked against the zip digest at retrieval.</li>
+      <li><code>data/selection.json</code> is the curated editorial list: common name, scientific name, genus row, form and preparation.</li>
+      <li><code>scripts/build_data.py</code> derives <code>data/berries.json</code> from those two files. It assigns each berry to a nutrient column by relative rank within this table and writes a neutral explanation of the placement.</li>
+      <li><code>scripts/validate_data.py</code> checks schema, source identity, required nutrients, plausible ranges, serving derivation, unique IDs and forbidden claim phrases.</li>
+      <li><code>scripts/refresh_guidance.py</code> matches the Health Canada Atom feed using <code>data/guidance-terms.json</code>; human-written summaries live in <code>data/guidance-summaries.json</code>.</li>
+      <li><code>scripts/generate_feed.py</code> publishes <code>feed.xml</code> from reviewed summaries and dataset releases only.</li>
+      <li><code>data/image-plan.json</code> is the curated list of Wikimedia Commons files, chosen for CC0, CC BY or CC BY-SA licences. Non-commercial and no-derivatives files are excluded.</li>
+      <li><code>scripts/image_sources.py prepare</code> is an owner-run, network-backed preparation tool. It downloads 480 px thumbnails, extracts artist, file-page and licence metadata, and writes <code>data/images.json</code> plus <code>images/*</code>. The browser never calls this tool.</li>
+      <li><code>scripts/generate_image_credits.py</code> generates <code>image-credits.html</code> from the committed attribution data, and <code>scripts/validate_data.py</code> checks local image digests, licence URLs and captions.</li>
+    </ol>
+
+    <h2>Serving basis</h2>
+    <p>Nutrition is stored per 100 g as published by USDA. The visible toggle converts values to a 175 mL serving using <code>serving.grams</code>, which are 75% of the USDA 1-cup portion: 175 mL is about three-quarters of a US cup. Health Canada's <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html">Fruit and Fruit Juices table</a> uses 125 mL for most fruit: 76 g for blackberries, 77 g for raw blueberries and 82 g for frozen unsweetened blueberries. Scaled to 175 mL those are 106.4 g, 107.8 g and 114.8 g; the values derived here from USDA cup weights are 108 g, 111 g and 116.3 g. The 175 mL view is a display convention for comparability with the sibling Periodic Table of Pulses, not a Health Canada serving recommendation. Per-serving values are derived at runtime and labelled as such; they are not independently reported by USDA.</p>
+
+    <h2>Source records</h2>
+    <ul>
+      <li>USDA FoodData Central, SR Legacy bulk release (2018-04) — <a href="https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip">dataset zip</a>; retrieved 2026-11-28; SHA-256 <code>0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef</code>.</li>
+      <li><a href="https://fdc.nal.usda.gov/api-spec/fdc_api.html">FDC API specification</a> — field definitions; retrieved 2026-11-28. The per-record links on the table point to the public FDC food endpoint. It uses the published <code>DEMO_KEY</code> and may rate-limit heavy use; the snapshot in this repo is the offline evidence.</li>
+      <li>Health Canada, <a href="https://www.canada.ca/en/health-canada/services/publications/food-nutrition/2019-canada-food-guide-food-classification-system-foods-beverages-categories.html">2019 Canada's Food Guide food classification system</a> — classification context; retrieved 2026-11-28.</li>
+      <li>Health Canada, <a href="https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/applying/selecting-little-no-added-sodium-saturated-fat-free-sugars.html">selecting foods with little or no added sodium, saturated fat or free sugars</a> — guidance context; retrieved 2026-11-28.</li>
+      <li>Health Canada, <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html">Nutrient values of some common foods (2008), Fruit and Fruit Juices</a> — published fruit measures used as a serving cross-check; retrieved 2026-11-28.</li>
+      <li>Health Canada, <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/rss-feed.html">Food and Nutrition RSS feeds page</a> and its <a href="https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/fn-an/fn-an-eng.xml">Atom feed</a> — guidance monitor source; retrieved 2026-11-28.</li>
+      <li>Health Canada, <a href="https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/section-1-foundation-healthy-eating.html">Canada's Food Guide, Section 1</a> — general guidance context; retrieved 2026-11-28.</li>
+      <li>Wikimedia Commons, retrieved 2026-11-28 — illustrative food photographs only. Each file page, photographer and licence are listed on the <a href="image-credits.html">image credits page</a> and in <code>data/images.json</code>.</li>
+    </ul>
+
+    <h2>Review status</h2>
+    <p>Every nutrient record starts as <strong>Sourced, not yet checked</strong> (agent-extracted). A person must check the cited record before a value is marked verified. Unaudited or disputed records are shown with their status and a pre-filled correction link. No status is a health rating.</p>
+  </main>
+</body>
+</html>

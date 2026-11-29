@@ -1,0 +1,4712 @@
+{
+  "metadata": {
+    "dataset": "USDA FoodData Central SR Legacy (2018-04 bulk release)",
+    "source_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+    "source_sha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef",
+    "retrieval_date": "2026-11-28",
+    "api_spec": "https://fdc.nal.usda.gov/api-spec/fdc_api.html",
+    "note": "Fields extracted verbatim from the cited USDA bulk release for the selected FDC IDs. Not a page-derived artifact."
+  },
+  "foodRecords": [
+    {
+      "fdcId": 173946,
+      "description": "Blackberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.53,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 4.88,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 29.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.39,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 5.3,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.62,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 20.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 22.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 25.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 9.61,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 43.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 25.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 25.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 162,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 21.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 144.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171710,
+      "description": "Blackberries, frozen, unsweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 10.7,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 29.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 140,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.25,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 15.7,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 64.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.18,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 3.1,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 5.0,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.8,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 22.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 30.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": "Calculated"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "package (18 oz)",
+          "gramWeight": 510.0
+        },
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 151.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171709,
+      "description": "Blackberries, canned, heavy syrup, solids and liquids",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 2.8,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 27.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.31,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 3.4,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.65,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 17.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 14.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 21.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 99.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 23.1,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 92.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.18,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 27.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 19.7,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 27.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 256.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168982,
+      "description": "Blackberries, wild, raw (Alaska Native)",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "American Indian/Alaska Native Foods"
+      },
+      "foodNutrients": [
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 3.65,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 75.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 9.84,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 52.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.15,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.84,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 3.2,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.21,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 4.7,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": "Calculated"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 157.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171711,
+      "description": "Blueberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 77.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 9.7,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 14.5,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 57.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.16,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 9.96,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.4,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.28,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.74,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 148.0
+        },
+        {
+          "measure": "berries",
+          "gramWeight": 68.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173950,
+      "description": "Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 12.2,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 51.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 8.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 54.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.07,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.42,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.7,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.18,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 2.5,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 8.45,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors not used"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "package (20 oz)",
+          "gramWeight": 567.0
+        },
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 155.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173951,
+      "description": "Blueberries, frozen, sweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.2,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Analytical data"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 19.7,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 85.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.39,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.4,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 22.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 60.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.06,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 7.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "package (10 oz)",
+          "gramWeight": 284.0
+        },
+        {
+          "measure": "cup, thawed",
+          "gramWeight": 230.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173948,
+      "description": "Blueberries, canned, heavy syrup, solids and liquids",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 20.5,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.65,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.33,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 1.1,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 22.1,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 88.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 40.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.07,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 1.6,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Yield; Retention factors not used"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 256.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168179,
+      "description": "Blueberries, canned, light syrup, drained",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 17.4,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 54.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.09,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.04,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.6,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.43,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 0.5,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 22.7,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 88.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 2.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 244.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168158,
+      "description": "Blueberries, dried, sweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 18.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 36.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 23.8,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 12.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 12.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 317,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 19.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 214,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.49,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 12.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 2.5,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 7.5,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.9,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 67.5,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 80.0,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 40.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168180,
+      "description": "Blueberries, wild, canned, heavy syrup, drained",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 28.3,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 107,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 19.3,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 19.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 46.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.12,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.56,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.9,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 2.2,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 14.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 0.3,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 319.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171712,
+      "description": "Boysenberries, canned, heavy syrup",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 22.3,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 88.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 18.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 90.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.19,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.99,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.6,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.43,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 6.2,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": null
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 34.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 256.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171713,
+      "description": "Boysenberries, frozen, unsweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 6.89,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 5.3,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 63.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 63.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.1,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.85,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 16.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 27.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 3.1,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 63.0,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 27.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 139,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.22,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 12.2,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 50.0,
+          "derivation": "Calculated"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 132.0
+        },
+        {
+          "measure": "package (10 oz)",
+          "gramWeight": 284.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171722,
+      "description": "Cranberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 46.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 3.6,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.23,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.46,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 14.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 12.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 4.27,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 80.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.09,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 8.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, chopped",
+          "gramWeight": 110.0
+        },
+        {
+          "measure": "cup, whole",
+          "gramWeight": 100.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171723,
+      "description": "Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Recipe; Approximate ingredient proportions (ex. combination of several recipes)"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 308,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 0.2,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Recipe; Approximate ingredient proportions (ex. combination of several recipes)"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 8.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 5.3,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.39,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.17,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 82.8,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 72.6,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 9.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 49.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.1,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 40.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173964,
+      "description": "Currants, red and white, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 7.37,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 8.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 13.8,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 56.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 33.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 275,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.23,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.4,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.3,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 44.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 41.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 112.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171724,
+      "description": "Currants, zante, dried",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 3.43,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.4,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 1.88,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 36.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 99.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 43.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 62.3,
+          "derivation": "Nutrient that is based on other nutrient/s; value used directly, ex. Nut.#204 from Nut.#298"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 88.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 777,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.37,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 77.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 290,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 4.7,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 144.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171727,
+      "description": "Elderberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": null
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.11,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.66,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 36.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 39.0,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 1.6,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 18.4,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 73.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 38.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 280,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 145.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173030,
+      "description": "Gooseberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 10.2,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 44.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 25.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 198,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.12,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.88,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 27.7,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.3,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.31,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 27.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 150.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173031,
+      "description": "Gooseberries, canned, light syrup pack, solids and liquids",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 3.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.65,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.4,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.33,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 18.8,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 73.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 16.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 77.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.11,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 252.0
+        }
+      ]
+    },
+    {
+      "fdcId": 169088,
+      "description": "Loganberries, frozen",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 5.3,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 7.7,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 26.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 145,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.34,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 13.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 55.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 15.3,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.64,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 21.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 26.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.52,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 147.0
+        }
+      ]
+    },
+    {
+      "fdcId": 169913,
+      "description": "Mulberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 8.1,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 6.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.12,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 39.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 194,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 9.8,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 43.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.44,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 36.4,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 1.7,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 1.85,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 18.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 38.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "fruit",
+          "gramWeight": 15.0
+        },
+        {
+          "measure": "cup",
+          "gramWeight": 140.0
+        }
+      ]
+    },
+    {
+      "fdcId": 167755,
+      "description": "Raspberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 21.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 11.9,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 52.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 21.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 151,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 26.2,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 4.42,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 25.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.42,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 21.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 6.5,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.69,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 22.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 29.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.2,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "pint as purchased, yields",
+          "gramWeight": 312.0
+        },
+        {
+          "measure": "raspberries",
+          "gramWeight": 19.0
+        },
+        {
+          "measure": "cup",
+          "gramWeight": 123.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168209,
+      "description": "Raspberries, frozen, red, unsweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 1.15,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.3,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.76,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 23.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 30.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 17.6,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 12.6,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 56.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 6.54,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 24.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 184,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.31,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": "Calculated"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 140.0
+        }
+      ]
+    },
+    {
+      "fdcId": 167757,
+      "description": "Raspberries, frozen, red, sweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 21.8,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 15.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 114,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.18,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 26.2,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 103,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.7,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 4.4,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.65,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 17.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 16.5,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 26.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, thawed",
+          "gramWeight": 250.0
+        },
+        {
+          "measure": "package (10 oz)",
+          "gramWeight": 284.0
+        }
+      ]
+    },
+    {
+      "fdcId": 167756,
+      "description": "Raspberries, canned, red, heavy syrup pack, solids and liquids",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 20.1,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 8.7,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.83,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 3.3,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.42,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 9.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 23.4,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 91.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 94.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.16,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 256.0
+        }
+      ]
+    },
+    {
+      "fdcId": 167762,
+      "description": "Strawberries, raw",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.14,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 24.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.67,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 58.8,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 24.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 153,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 4.89,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 16.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 7.68,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 32.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 24.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.41,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 24.0,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, pureed",
+          "gramWeight": 232.0
+        },
+        {
+          "measure": "large (1-3/8\" dia)",
+          "gramWeight": 18.0
+        },
+        {
+          "measure": "cup, sliced",
+          "gramWeight": 166.0
+        },
+        {
+          "measure": "pint as purchased, yields",
+          "gramWeight": 357.0
+        },
+        {
+          "measure": "cup, halves",
+          "gramWeight": 152.0
+        },
+        {
+          "measure": "medium (1-1/4\" dia)",
+          "gramWeight": 12.0
+        },
+        {
+          "measure": "extra large (1-5/8\" dia)",
+          "gramWeight": 27.0
+        },
+        {
+          "measure": "NLEA serving",
+          "gramWeight": 147.0
+        },
+        {
+          "measure": "cup, whole",
+          "gramWeight": 144.0
+        },
+        {
+          "measure": "small (1\" dia)",
+          "gramWeight": 7.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168173,
+      "description": "Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 4.56,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 17.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 17.0,
+          "derivation": null
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 16.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 148,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.13,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 9.13,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 35.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.43,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.1,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.75,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 41.2,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 17.0,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, unthawed",
+          "gramWeight": 149.0
+        },
+        {
+          "measure": "cup, thawed",
+          "gramWeight": 221.0
+        },
+        {
+          "measure": "berry",
+          "gramWeight": 10.6
+        },
+        {
+          "measure": "package (20 oz)",
+          "gramWeight": 567.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168174,
+      "description": "Strawberries, frozen, sweetened, sliced",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 15.0,
+          "derivation": null
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 15.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 24.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Analytical data"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.53,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 41.4,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 15.0,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 1.9,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.59,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 7.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 25.9,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 96.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 11.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 98.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.06,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup, thawed",
+          "gramWeight": 255.0
+        },
+        {
+          "measure": "package (10 oz)",
+          "gramWeight": 284.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168172,
+      "description": "Strawberries, canned, heavy syrup pack, solids and liquids",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": null
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 21.8,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 28.0,
+          "derivation": null
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.56,
+          "derivation": null
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 31.7,
+          "derivation": null
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 1.7,
+          "derivation": null
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.49,
+          "derivation": null
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 8.0,
+          "derivation": null
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": null
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": null
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 23.5,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 92.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": null
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 86.0,
+          "derivation": null
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.09,
+          "derivation": null
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 254.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173961,
+      "description": "Cranberry sauce, canned, sweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": null
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 31.8,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 3.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 28.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.03,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 40.4,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 159,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.9,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 1.1,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.41,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 4.0,
+          "derivation": "Analytical"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 5.0,
+          "derivation": "Analytical"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "slice (1/2\" thick, approx 8 slices per can)",
+          "gramWeight": 57.0
+        },
+        {
+          "measure": "cup",
+          "gramWeight": 277.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168117,
+      "description": "Cranberry juice, unsweetened",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 12.1,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 8.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 77.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.1,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 9.3,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.39,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.25,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 6.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 13.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 2.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 12.2,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 46.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 0.1,
+          "derivation": null
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors used"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 253.0
+        },
+        {
+          "measure": "fl oz",
+          "gramWeight": 31.6
+        }
+      ]
+    },
+    {
+      "fdcId": 167738,
+      "description": "Pie fillings, blueberry, canned",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Sweets"
+      },
+      "foodNutrients": [
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.41,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 2.6,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.8,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 10.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 0.7,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 27.0,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 115,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.1,
+          "derivation": "Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 44.4,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 181,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 1.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 37.8,
+          "derivation": "Label claim (back calculated from label by NDL staff; Calculated from label claim/serving (g or %RDI)"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "serving",
+          "gramWeight": 151.0
+        },
+        {
+          "measure": "cup",
+          "gramWeight": 262.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173947,
+      "description": "Blackberry juice, canned",
+      "dataType": "SR Legacy",
+      "publicationDate": "4/1/2019",
+      "foodCategory": {
+        "description": "Fruits and Fruit Juices"
+      },
+      "foodNutrients": [
+        {
+          "number": "203",
+          "name": "Protein",
+          "unit": "g",
+          "amount": 0.3,
+          "derivation": "Taken from another source--other tables of food composition"
+        },
+        {
+          "number": "401",
+          "name": "Vitamin C, total ascorbic acid",
+          "unit": "mg",
+          "amount": 11.3,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "417",
+          "name": "Folate, total",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "291",
+          "name": "Fiber, total dietary",
+          "unit": "g",
+          "amount": 0.1,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "303",
+          "name": "Iron, Fe",
+          "unit": "mg",
+          "amount": 0.48,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "304",
+          "name": "Magnesium, Mg",
+          "unit": "mg",
+          "amount": 21.0,
+          "derivation": "Taken from another source--other tables of food composition"
+        },
+        {
+          "number": "305",
+          "name": "Phosphorus, P",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Taken from another source--other tables of food composition"
+        },
+        {
+          "number": "307",
+          "name": "Sodium, Na",
+          "unit": "mg",
+          "amount": 1.0,
+          "derivation": "Taken from another source--other tables of food composition"
+        },
+        {
+          "number": "269",
+          "name": "Total Sugars",
+          "unit": "g",
+          "amount": 7.7,
+          "derivation": "Other procedure used from imputing"
+        },
+        {
+          "number": "301",
+          "name": "Calcium, Ca",
+          "unit": "mg",
+          "amount": 12.0,
+          "derivation": "Taken from another source--other tables of food composition"
+        },
+        {
+          "number": "306",
+          "name": "Potassium, K",
+          "unit": "mg",
+          "amount": 135,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "309",
+          "name": "Zinc, Zn",
+          "unit": "mg",
+          "amount": 0.41,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "431",
+          "name": "Folic acid",
+          "unit": "µg",
+          "amount": 0.0,
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)"
+        },
+        {
+          "number": "205",
+          "name": "Carbohydrate, by difference",
+          "unit": "g",
+          "amount": 7.8,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "208",
+          "name": "Energy",
+          "unit": "kcal",
+          "amount": 38.0,
+          "derivation": "Calculated"
+        },
+        {
+          "number": "432",
+          "name": "Folate, food",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors used"
+        },
+        {
+          "number": "435",
+          "name": "Folate, DFE",
+          "unit": "µg",
+          "amount": 10.0,
+          "derivation": "Calculated"
+        }
+      ],
+      "foodPortions": [
+        {
+          "measure": "cup",
+          "gramWeight": 250.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method — Periodic Table of Berries</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">How the table works</p>
+    <h1>Method</h1>
+    <p class="lede">This is a data-viewing metaphor, not a nutrition ranking. It reports published numbers, says where they came from and labels anything derived.</p>
+    <nav aria-label="Site"><a href="index.html">Table</a><a href="data-provenance.html">Data provenance</a><a href="image-credits.html">Image credits</a><a href="feed.xml">Feed</a></nav>
+  </header>
+
+  <main class="prose">
+    <h2>Selection</h2>
+    <p>Thirty-four records were selected from the pinned USDA SR Legacy release: raw, frozen, canned and dried forms of berry fruits plus four clearly labelled products (cranberry sauce, cranberry juice, blueberry pie filling and canned blackberry juice). Syrup-packed and sweetened entries say so on the detail panel. No record was chosen for a health effect, and no nutrient value was invented where the source omitted one.</p>
+
+    <h2>Rows and columns</h2>
+    <p>Rows are botanical genera taken from the recorded fruit: Fragaria, Morus, Ribes, Rubus, Sambucus, Vaccinium and Vitis. Zante currants are dried <em>Vitis vinifera</em> grapes, so they sit in Vitis rather than Ribes. The five nutrient dimensions are fibre density, potassium density, vitamin C density, folate density and lower sodium, all per 100 g. For each record the table compares its percentile rank across those dimensions and places it in the column where it ranks highest. The "lower sodium" column uses an inverted rank: it means relatively low sodium compared with the other records here. This is a navigation device, not a health claim.</p>
+
+    <h2>Units and derivation</h2>
+    <p>USDA publishes the stored values per 100 g. The "Per 100 g" view shows them unchanged; energy in kJ uses the standard 4.184 multiplier and is shown alongside kcal. The "Per 175 mL serving" view multiplies every nutrient by <code>serving.grams / 100</code>. Serving grams are 75% of the USDA 1-cup portion: 175 mL is approximately three-quarters of a US cup. Health Canada's <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html">common-foods table</a> uses 125 mL for most fruit, for example 76 g of blackberries and 77 g of raw blueberries. Where a comparable record exists the panel shows that published measure scaled to 175 mL as a cross-check; the 175 mL view is this site's display convention, not a Health Canada serving recommendation. "Not reported" means the source did not publish a value; it never means zero.</p>
+
+    <h2>Verification and corrections</h2>
+    <p>Values are marked <em>Sourced, not yet checked</em> until a person has compared the panel with the linked USDA record. The status vocabulary is Verified, Sourced (not yet checked), Unaudited and Disputed. A dispute must link a counter-source and a retrieval date. There is no health ranking or qualitative sodium- or sugar-risk label unless a cited source defines the threshold being used.</p>
+
+    <h2>Guidance monitor</h2>
+    <p>The Health Canada Food and Nutrition Atom feed is snapshotted in the repository. <code>data/guidance-terms.json</code> defines required, optional and excluded terms; matching is discovery, not endorsement. A matched record is published in <code>feed.xml</code> only after a person reads the source and writes a summary in <code>data/guidance-summaries.json</code> with reviewer and date. Without that entry the item is listed as "summary pending human review" and is excluded from the feed.</p>
+
+    <h2>Images</h2>
+    <p>Thumbnails are illustrative Wikimedia Commons photographs stored in this repository. They are not attached to USDA nutrient records and do not affect placement in the table. For processed forms without a distinct free photograph, the caption says "illustrative photo". The plan admits only CC0, CC BY and CC BY-SA files; non-commercial and no-derivatives files are excluded. The detail panel shows the photographer and licence, and links to the full <a href="image-credits.html">image credits page</a>.</p>
+
+    <h2>Boundary of the site</h2>
+    <p>No page gives medical advice or claims that a food prevents, treats or causes a disease. Statements such as "good for anemia" or "lowers cholesterol" are rejected by build-time validation. Serving sizes and food-guide categories are contextual; they are not prescriptions. Records for raw ingredients are reported as published and are not preparation instructions.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "note": "Editor-owned matcher for the Health Canada Food and Nutrition Atom feed. A record is included when it has at least one required term, no excluded term, and a score of at least min_score. Optional terms only raise the score. This is a discovery filter, not an editorial endorsement."
+  },
+  "feedUrl": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/fn-an/fn-an-eng.xml",
+  "sourceId": "hc-rss-feed",
+  "minScore": 2,
+  "requiredAny": [
+    "food guide",
+    "dietary guideline",
+    "nutrition guidance",
+    "healthy eating",
+    "food labelling",
+    "labelling",
+    "fruit",
+    "berry",
+    "berries",
+    "strawberry",
+    "raspberry",
+    "blueberry",
+    "cranberry",
+    "currant",
+    "gooseberry",
+    "mulberry",
+    "elderberry"
+  ],
+  "optionalAny": [
+    "guidance",
+    "serving",
+    "nutrient",
+    "food",
+    "dietary",
+    "consumption",
+    "update"
+  ],
+  "excludedAny": [
+    "recall",
+    "allergen alert",
+    "temporary marketing authorization",
+    "pesticide residue",
+    "import alert",
+    "foodborne illness"
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "note": "Curated editorial selection. Each id must exist in data/fdc-snapshot.json. Genus is the botanical genus of the source fruit; Zante currants are Vitis vinifera grapes, not Ribes."
+  },
+  "berries": [
+    {
+      "id": "blackberry-raw",
+      "fdcId": 173946,
+      "commonName": "Blackberries",
+      "scientificName": "Rubus fruticosus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": [
+        "brambleberry"
+      ],
+      "hcReference": {
+        "measure": "125 mL",
+        "grams": 76,
+        "scaled175Grams": 106.4,
+        "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "id": "blackberry-frozen",
+      "fdcId": 171710,
+      "commonName": "Blackberries, frozen",
+      "scientificName": "Rubus fruticosus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "aliases": []
+    },
+    {
+      "id": "blackberry-canned-syrup",
+      "fdcId": 171709,
+      "commonName": "Blackberries in heavy syrup",
+      "scientificName": "Rubus fruticosus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup, solids and liquids",
+      "aliases": []
+    },
+    {
+      "id": "blackberry-wild-raw",
+      "fdcId": 168982,
+      "commonName": "Wild blackberries",
+      "scientificName": "Rubus spp.",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "raw (Alaska Native)",
+      "aliases": [
+        "wild brambleberry"
+      ]
+    },
+    {
+      "id": "blueberry-raw",
+      "fdcId": 171711,
+      "commonName": "Blueberries",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": [
+        "highbush blueberry"
+      ],
+      "hcReference": {
+        "measure": "125 mL",
+        "grams": 77,
+        "scaled175Grams": 107.8,
+        "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "id": "blueberry-frozen-unsweetened",
+      "fdcId": 173950,
+      "commonName": "Blueberries, frozen unsweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "aliases": [],
+      "hcReference": {
+        "measure": "125 mL",
+        "grams": 82,
+        "scaled175Grams": 114.8,
+        "source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "id": "blueberry-frozen-sweetened",
+      "fdcId": 173951,
+      "commonName": "Blueberries, frozen sweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "frozen, sweetened",
+      "aliases": []
+    },
+    {
+      "id": "blueberry-canned-heavy-syrup",
+      "fdcId": 173948,
+      "commonName": "Blueberries in heavy syrup",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup, solids and liquids",
+      "aliases": []
+    },
+    {
+      "id": "blueberry-canned-light-syrup",
+      "fdcId": 168179,
+      "commonName": "Blueberries in light syrup, drained",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "canned in light syrup, drained",
+      "aliases": []
+    },
+    {
+      "id": "blueberry-dried-sweetened",
+      "fdcId": 168158,
+      "commonName": "Blueberries, dried sweetened",
+      "scientificName": "Vaccinium corymbosum",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "dried, sweetened",
+      "aliases": []
+    },
+    {
+      "id": "blueberry-wild-canned-heavy-syrup",
+      "fdcId": 168180,
+      "commonName": "Wild blueberries in heavy syrup",
+      "scientificName": "Vaccinium spp.",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "wild, canned in heavy syrup, drained",
+      "aliases": [
+        "lowbush blueberry"
+      ]
+    },
+    {
+      "id": "boysenberry-canned-syrup",
+      "fdcId": 171712,
+      "commonName": "Boysenberries in heavy syrup",
+      "scientificName": "Rubus ursinus × Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup",
+      "aliases": []
+    },
+    {
+      "id": "boysenberry-frozen",
+      "fdcId": 171713,
+      "commonName": "Boysenberries, frozen",
+      "scientificName": "Rubus ursinus × Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "aliases": []
+    },
+    {
+      "id": "cranberry-raw",
+      "fdcId": 171722,
+      "commonName": "Cranberries",
+      "scientificName": "Vaccinium macrocarpon",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "cranberry-dried-sweetened",
+      "fdcId": 171723,
+      "commonName": "Cranberries, dried sweetened",
+      "scientificName": "Vaccinium macrocarpon",
+      "group": "Vaccinium",
+      "form": "whole fruit",
+      "preparation": "dried, sweetened",
+      "aliases": []
+    },
+    {
+      "id": "currant-red-white-raw",
+      "fdcId": 173964,
+      "commonName": "Red and white currants",
+      "scientificName": "Ribes rubrum",
+      "group": "Ribes",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "currant-zante-dried",
+      "fdcId": 171724,
+      "commonName": "Zante currants",
+      "scientificName": "Vitis vinifera",
+      "group": "Vitis",
+      "form": "whole fruit",
+      "preparation": "dried small grapes",
+      "aliases": [
+        "dried Corinth grapes"
+      ]
+    },
+    {
+      "id": "elderberry-raw",
+      "fdcId": 171727,
+      "commonName": "Elderberries",
+      "scientificName": "Sambucus nigra",
+      "group": "Sambucus",
+      "form": "whole fruit",
+      "preparation": "raw; reported as published, not a preparation recommendation",
+      "aliases": []
+    },
+    {
+      "id": "gooseberry-raw",
+      "fdcId": 173030,
+      "commonName": "Gooseberries",
+      "scientificName": "Ribes uva-crispa",
+      "group": "Ribes",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "gooseberry-canned-light-syrup",
+      "fdcId": 173031,
+      "commonName": "Gooseberries in light syrup",
+      "scientificName": "Ribes uva-crispa",
+      "group": "Ribes",
+      "form": "whole fruit",
+      "preparation": "canned in light syrup pack, solids and liquids",
+      "aliases": []
+    },
+    {
+      "id": "loganberry-frozen",
+      "fdcId": 169088,
+      "commonName": "Loganberries, frozen",
+      "scientificName": "Rubus × loganobaccus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "frozen",
+      "aliases": []
+    },
+    {
+      "id": "mulberry-raw",
+      "fdcId": 169913,
+      "commonName": "Mulberries",
+      "scientificName": "Morus spp.",
+      "group": "Morus",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "raspberry-raw",
+      "fdcId": 167755,
+      "commonName": "Raspberries",
+      "scientificName": "Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "raspberry-frozen-unsweetened",
+      "fdcId": 168209,
+      "commonName": "Raspberries, frozen unsweetened",
+      "scientificName": "Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "frozen, red, unsweetened",
+      "aliases": []
+    },
+    {
+      "id": "raspberry-frozen-sweetened",
+      "fdcId": 167757,
+      "commonName": "Raspberries, frozen sweetened",
+      "scientificName": "Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "frozen, red, sweetened",
+      "aliases": []
+    },
+    {
+      "id": "raspberry-canned-syrup",
+      "fdcId": 167756,
+      "commonName": "Raspberries in heavy syrup",
+      "scientificName": "Rubus idaeus",
+      "group": "Rubus",
+      "form": "whole fruit",
+      "preparation": "canned, red, heavy syrup pack, solids and liquids",
+      "aliases": []
+    },
+    {
+      "id": "strawberry-raw",
+      "fdcId": 167762,
+      "commonName": "Strawberries",
+      "scientificName": "Fragaria × ananassa",
+      "group": "Fragaria",
+      "form": "whole fruit",
+      "preparation": "raw",
+      "aliases": []
+    },
+    {
+      "id": "strawberry-frozen-unsweetened",
+      "fdcId": 168173,
+      "commonName": "Strawberries, frozen unsweetened",
+      "scientificName": "Fragaria × ananassa",
+      "group": "Fragaria",
+      "form": "whole fruit",
+      "preparation": "frozen, unsweetened",
+      "aliases": []
+    },
+    {
+      "id": "strawberry-frozen-sweetened",
+      "fdcId": 168174,
+      "commonName": "Strawberries, frozen sweetened",
+      "scientificName": "Fragaria × ananassa",
+      "group": "Fragaria",
+      "form": "whole fruit",
+      "preparation": "frozen, sweetened, sliced",
+      "aliases": []
+    },
+    {
+      "id": "strawberry-canned-syrup",
+      "fdcId": 168172,
+      "commonName": "Strawberries in heavy syrup",
+      "scientificName": "Fragaria × ananassa",
+      "group": "Fragaria",
+      "form": "whole fruit",
+      "preparation": "canned in heavy syrup pack, solids and liquids",
+      "aliases": []
+    },
+    {
+      "id": "cranberry-sauce-canned",
+      "fdcId": 173961,
+      "commonName": "Cranberry sauce, canned",
+      "scientificName": "Vaccinium macrocarpon",
+      "group": "Vaccinium",
+      "form": "prepared product",
+      "preparation": "canned, sweetened",
+      "aliases": []
+    },
+    {
+      "id": "cranberry-juice-unsweetened",
+      "fdcId": 168117,
+      "commonName": "Cranberry juice, unsweetened",
+      "scientificName": "Vaccinium macrocarpon",
+      "group": "Vaccinium",
+      "form": "juice",
+      "preparation": "bottled, unsweetened",
+      "aliases": []
+    },
+    {
+      "id": "blueberry-pie-filling",
+      "fdcId": 167738,
+      "commonName": "Blueberry pie filling",
+      "scientificName": "Vaccinium spp.",
+      "group": "Vaccinium",
+      "form": "prepared product",
+      "preparation": "canned pie filling",
+      "aliases": []
+    },
+    {
+      "id": "blackberry-juice-canned",
+      "fdcId": 173947,
+      "commonName": "Blackberry juice, canned",
+      "scientificName": "Rubus spp.",
+      "group": "Rubus",
+      "form": "juice",
+      "preparation": "canned",
+      "aliases": []
+    }
+  ]
+}

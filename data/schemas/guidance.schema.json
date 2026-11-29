@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/baseline0/berries/data/schemas/guidance.schema.json",
+  "title": "Health Canada guidance monitor output",
+  "type": "object",
+  "required": ["meta", "items"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["feedUrl", "sourceSnapshot", "sourceSnapshotSha256", "matcher", "summaries"],
+      "properties": {
+        "feedUrl": {"type": "string", "pattern": "^https://www\\.canada\\.ca/"},
+        "sourceSnapshot": {"type": "string"},
+        "sourceSnapshotSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "fetchedFrom": {"type": "string"},
+        "matcher": {"type": "string"},
+        "summaries": {"type": "string"},
+        "note": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "url", "published", "sourceSummary", "matchedRequiredTerms", "matchedOptionalTerms", "matchedExcludedTerms", "score", "summary", "reviewedBy", "reviewedDate", "summaryStatus"],
+        "properties": {
+          "title": {"type": "string", "minLength": 3},
+          "url": {"type": "string", "pattern": "^https://www\\.canada\\.ca/"},
+          "published": {"type": "string", "minLength": 10},
+          "updated": {"type": "string"},
+          "sourceSummary": {"type": "string"},
+          "matchedRequiredTerms": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "matchedOptionalTerms": {"type": "array", "items": {"type": "string"}},
+          "matchedExcludedTerms": {"type": "array", "maxItems": 0, "items": {"type": "string"}},
+          "score": {"type": "integer", "minimum": 1},
+          "summary": {"type": "string"},
+          "reviewedBy": {"type": "string"},
+          "reviewedDate": {"type": "string"},
+          "summaryStatus": {"type": "string", "enum": ["summary-reviewed", "summary-pending"]}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
